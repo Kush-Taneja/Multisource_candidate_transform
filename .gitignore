@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Resumes directory 
+resumes/
+examples/candidate_aditya
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

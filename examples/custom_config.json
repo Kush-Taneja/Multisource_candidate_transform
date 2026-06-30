@@ -1,0 +1,11 @@
+{
+  "fields": [
+    { "path": "candidate_name", "from": "full_name", "type": "string", "required": true },
+    { "path": "email", "from": "emails[0]", "type": "string" },
+    { "path": "skills", "from": "skills[].name", "type": "string[]" },
+    { "path": "current_title", "from": "headline", "type": "string" }
+  ],
+  "include_confidence": true,
+  "include_provenance": false,
+  "on_missing": "omit"
+}
